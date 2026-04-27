@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <title>DigiTech</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: rgba(0, 0, 0, 0.5);
+      position: fixed;
+      width: 100%;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+    .nav a {
+      margin-left: 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(to right, #0f172a, #1e293b);
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin: 20px 0;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background: #38bdf8;
+      border: none;
+      color: black;
+      cursor: pointer;
+    }
+
+    /* Section */
+    .section {
+      padding: 80px 50px;
+      text-align: center;
+    }
+
+    .services {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+
+    /* Footer */
+    .footer {
+      background: black;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">DigiTech</div>
+    <div class="nav">
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div>
+      <h1>Membangun Masa Depan Digital</h1>
+      <p>Solusi teknologi inovatif untuk bisnis modern</p>
+      <button class="btn">Get Started</button>
+    </div>
+  </div>
+
+  <!-- About -->
+  <div class="section" id="about">
+    <h2>Tentang DigiTech</h2>
+    <p>
+      DigiTech adalah perusahaan teknologi yang berfokus pada pengembangan solusi digital,
+      mulai dari pengembangan web, aplikasi mobile, hingga sistem berbasis AI dan IoT.
+    </p>
+  </div>
+
+  <!-- Services -->
+  <div class="section" id="services">
+    <h2>Layanan Kami</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Membangun website modern dan responsif</p>
+      </div>
+      <div class="card">
+        <h3>Mobile Apps</h3>
+        <p>Aplikasi Android & iOS berkualitas tinggi</p>
+      </div>
+      <div class="card">
+        <h3>IoT Solutions</h3>
+        <p>Integrasi perangkat pintar dan sistem otomatis</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="section" id="contact">
+    <h2>Kontak</h2>
+    <p>Email: info@digitech.com</p>
+    <p>Phone: +62 812-3456-7890</p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>© 2026 DigiTech. All Rights Reserved.</p>
+  </div>
+
+</body>
+
+</html>
