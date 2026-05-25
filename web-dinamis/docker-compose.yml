@@ -12,8 +12,8 @@ services:
       - ./db_data/dbcompro.sql:/docker-entrypoint-initdb.d/dbcompro.sql
     restart: always
 
-  container-statis:
-    image: ${DOCKERHUB_USERNAME}/compro_2388010047:latest
+  container-static:
+    image: ${DOCKERHUB_USERNAME}/compro_2388010033:latest
     ports:
       - "80:80"
     restart: always
