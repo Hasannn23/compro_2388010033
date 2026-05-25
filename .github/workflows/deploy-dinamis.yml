@@ -1,4 +1,4 @@
-name: Deploy Web Dinamis to AWS EC2
+name: Deploy Web Dinami to AWS EC2
 on:
   push:
     branches: [ main ]
