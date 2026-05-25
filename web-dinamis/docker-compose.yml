@@ -28,7 +28,7 @@ services:
       DB_USER: usercompro_2388010033
       DB_PASSWORD: ga0PfkOqDdqKjY_A
       DB_NAME: dbcompro
-      NEXTAUTH_URL: http://13.238.128.212:3000
+      NEXTAUTH_URL: http://3.27.171.107:3000
       NEXTAUTH_SECRET: superrahasiabanget12345678901234
     depends_on:
       - db-webdinamis
